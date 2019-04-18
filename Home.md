@@ -1,4 +1,4 @@
-[Go to my mark](#some-text)
+[Go to my mark](#Euler's Method)
 <br/>
 <br/>
 <br/>
@@ -25,7 +25,7 @@
 <br/>
 <br/>
 Welcome to the ModelingMethods wiki!
-## <a name="some-text">My header with a lot of words, and punctuation</a>
+## <a name="Euler's Method">Euler's Method</a>
 <br/>
 <br/>
 <br/>
@@ -50,19 +50,3 @@ Welcome to the ModelingMethods wiki!
 <br/>
 <br/>
 <br/>
-
-## My header with a lot of words, and punctuation
-
-
-
-
-
-
-
-
-
-
-
-[Go to my mark](#some-text)
-l
-l
